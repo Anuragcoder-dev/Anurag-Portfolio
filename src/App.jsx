@@ -18,7 +18,7 @@ const App = () => {
         <Navbar />
         <About />
         <Skills />
-        <Work />
+        {/* <Work /> */}
         <Education />
         <Contact />
         <Footer />

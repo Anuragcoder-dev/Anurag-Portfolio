@@ -1,5 +1,5 @@
 import { TypeAnimation } from "react-type-animation";
-import Image from "../assets/Gemini_Generated_Image_y4b4tzy4b4tzy4b4.png";
+import Image from "../../public/Gemini_Generated_Image_ij13xgij13xgij13.png";
 import Tilt from "react-parallax-tilt";
 
 const About = () => {
@@ -12,7 +12,7 @@ const About = () => {
         <div className="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-2 leading-tight ">
             {" "}
-            Hii I Am Harsh Pandey
+            Hii I Am Anurag Singh
           </h1>
           <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-[#8245ec] leading-tight">
             <span className="text-white">I am a</span>
@@ -32,7 +32,7 @@ const About = () => {
             />
           </h3>
           <p className="text-base sm:text-xl text-gray-500 mb-5 mt-5 leading-relaxed">
-            Hi! I’m Harsh Pandey, a passionate [BCA] student and an aspiring
+            Hi! I’m Anurag Singh, a passionate [MCA] student and an aspiring
             Full-Stack Web Developer. I love building creative and user-focused
             web applications using technologies like HTML, CSS, JavaScript,
             React, Node.js, Express.js, and MongoDB.I enjoy turning ideas into
@@ -44,7 +44,7 @@ const About = () => {
             abilities.
           </p>
           <a
-            href="https://drive.google.com/file/d/17NXdwWnCrn5UIIBolCe_26o5PKbyANDw/view?usp=sharing"
+            href="https://drive.google.com/file/d/19bzJaquY4MeyGBVJL4ph-p0WMyZEa91I/view?usp=sharing"
             target="blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"

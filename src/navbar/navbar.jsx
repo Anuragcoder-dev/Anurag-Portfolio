@@ -49,9 +49,9 @@ const Navbar = () => {
       <div className="text-white py-5 flex justify-between items-center ">
         <div className="text-5xl font-semibold cursor-pointer mr-8">
           <span className="text-[#8245ec]">&lt;</span>
-          <span className="text-white">Harsh</span>
+          <span className="text-white">Anurag</span>
           <span className="text-[#8245ec]">/</span>
-          <span className="text-white">Pandey</span>
+          <span className="text-white">Singh</span>
           <span className="text-[#8245ec]">&gt;</span>
         </div>
         <ul className=" hidden md:flex space-x-8 text-gray-300 mr-8">
@@ -71,7 +71,7 @@ const Navbar = () => {
 
         <div className="hidden md:flex space-x-4 mr-8">
           <a
-            href="https://github.com/Linuxharsh"
+            href="https://github.com/Anuragcoder-dev"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-[#8245ec]"
@@ -79,7 +79,7 @@ const Navbar = () => {
             <FiGithub size={24} />
           </a>
           <a
-            href="https://www.linkedin.com/in/harshpandey-mern/"
+            href="https://www.linkedin.com/in/singh-anurag-6945a033b/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-[#8245ec]"
@@ -119,7 +119,7 @@ const Navbar = () => {
             ))}
             <div className="flex space-x-4">
               <a
-                href="https://github.com/Linuxharsh"
+                href="https://github.com/Anuragcoder-dev"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-white"
@@ -127,7 +127,7 @@ const Navbar = () => {
                 <FiGithub size={24} />
               </a>
                <a
-            href="https://www.linkedin.com/in/harshpandey-mern/"
+            href="https://www.linkedin.com/in/singh-anurag-6945a033b/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-[#8245ec]"

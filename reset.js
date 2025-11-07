@@ -54,16 +54,16 @@ export const SkillsInfo = [
     },
     {
       id: 1,
-      school: "Alpha Jr College",
+      school: "Sheth Anandilal Podar vidyalaya",
       date: "Sept 2018 - Aug 2020",
-      grade: "55 percent",
+      grade: "68 percent",
       desc: "I completed my 12th standard in the Commerce stream from [Alpha Jr College], under the [ CBSE ]. My studies during this period helped me build a strong foundation in logical thinking, mathematics, and computer fundamentals.Along with academics, I actively participated in school activities that developed my teamwork, communication, and problem-solving skills. This phase of my education inspired my interest in technology and motivated me to pursue a career in computer applications.",
     },
     {
       id: 2,
-      school: "Swami Vivekanand High School",
+      school: "Sheth Anandilal Podar vidyalaya",
       date: "Passout-2018",
-      grade: "50 percent",
+      grade: "70 percent",
       desc: "I completed my class 10th education from Swami Vivekanand High School, Maharashtra, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer basics.",
      
     },
