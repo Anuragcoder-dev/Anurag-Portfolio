@@ -44,7 +44,7 @@ const About = () => {
             abilities.
           </p>
           <a
-            href="https://drive.google.com/file/d/19bzJaquY4MeyGBVJL4ph-p0WMyZEa91I/view?usp=sharing"
+            href="https://drive.google.com/file/d/1EC5sNh6m7Nl2CnQEIRRg-EnKo7zhJaEK/view?usp=sharing"
             target="blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"

@@ -20,7 +20,7 @@ export const SkillsInfo = [
       { name: 'Express JS', },
       { name: 'MySQL', },
       { name: 'MongoDB', },
-      { name: 'Firebase', },
+      
     ],
   },
   {
@@ -28,7 +28,7 @@ export const SkillsInfo = [
     skills: [
       { name: 'C', },
       { name: 'C++', },
-      { name: 'Java', },
+      { name: 'PHP', },
       { name: 'JavaScript', },
     ],
   },
@@ -40,30 +40,30 @@ export const SkillsInfo = [
       { name: 'Postman', },
       { name: 'Vercel', },
       { name: 'Netlify', },
-      { name: 'Figma', },
+      
     ],
   },
 ];  
   export const education = [
     {
       id: 0,
-      school: "Rajarshi school of Management and Technology",
+      school: "Mahatma Gandhi Kashi Vidyapith ",
       date: "Sept 2021 - July 2025",
-      grade: "64 percent",
-      desc: "I have completed my Bachelor of Computer Applications (BCA) from [R.S.M.T ], an institution known for its commitment to quality education and practical learning in the field of computer science.During my time at college, I gained a strong foundation in programming, database management, and web development.The curriculum and hands-on projects helped me develop both technical and problem-solving skills, preparing me for real-world challenges in the IT industry My college experience not only enhanced my academic knowledge but also encouraged teamwork, creativity, and continuous learning — qualities that I continue to apply in my professional journey.",
+      grade: "CGPA: 6.57  ",
+      desc: "I have completed my Bachelor of Computer Applications (BCA) from [Mahatma Gandhi Kashi Vidyapith ], an institution known for its commitment to quality education and practical learning in the field of computer science.During my time at college, I gained a strong foundation in programming, database management, and web development.The curriculum and hands-on projects helped me develop both technical and problem-solving skills, preparing me for real-world challenges in the IT industry My college experience not only enhanced my academic knowledge but also encouraged teamwork, creativity, and continuous learning — qualities that I continue to apply in my professional journey.",
     },
     {
       id: 1,
-      school: "Sheth Anandilal Podar vidyalaya",
-      date: "Sept 2018 - Aug 2020",
+      school: " SMT Lal Muni Singh Inter Collage ",
+      date: "Sept 2020 - Aug 2021",
       grade: "68 percent",
-      desc: "I completed my 12th standard in the Commerce stream from [Alpha Jr College], under the [ CBSE ]. My studies during this period helped me build a strong foundation in logical thinking, mathematics, and computer fundamentals.Along with academics, I actively participated in school activities that developed my teamwork, communication, and problem-solving skills. This phase of my education inspired my interest in technology and motivated me to pursue a career in computer applications.",
+      desc: "I completed my 12th standard in the Science stream from [ SMT Lal Muni Singh Inter Collage ], under the [ UP Board ]. My studies during this period helped me build a strong foundation in logical thinking, mathematics, and computer fundamentals.Along with academics, I actively participated in school activities that developed my teamwork, communication, and problem-solving skills. This phase of my education inspired my interest in technology and motivated me to pursue a career in computer applications.",
     },
     {
       id: 2,
       school: "Sheth Anandilal Podar vidyalaya",
       date: "Passout-2018",
-      grade: "70 percent",
+      grade: "69 percent",
       desc: "I completed my class 10th education from Swami Vivekanand High School, Maharashtra, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer basics.",
      
     },
@@ -72,7 +72,7 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "Super-mall UI",
+      title: "CGPA: 6.57  ",
       description:
         "A small UI project i have made using basic tools ",
       image: null,

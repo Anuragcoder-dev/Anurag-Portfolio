@@ -79,7 +79,7 @@ const Navbar = () => {
             <FiGithub size={24} />
           </a>
           <a
-            href="https://www.linkedin.com/in/singh-anurag-6945a033b/"
+            href="https://www.linkedin.com/in/anuragsingh212001/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-[#8245ec]"
@@ -127,7 +127,7 @@ const Navbar = () => {
                 <FiGithub size={24} />
               </a>
                <a
-            href="https://www.linkedin.com/in/singh-anurag-6945a033b/"
+            href="https://www.linkedin.com/in/anuragsingh212001/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-[#8245ec]"
