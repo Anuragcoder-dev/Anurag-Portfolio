@@ -24,7 +24,6 @@ const Navbar = () => {
     console.log('Element found:', section);
     if(section) {
       section.scrollIntoView({behavior: 'smooth' });
-    } else {
     }
     setactivesection(sectionId);
     setisopen(false);

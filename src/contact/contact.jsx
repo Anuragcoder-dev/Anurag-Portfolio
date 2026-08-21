@@ -1,11 +1,10 @@
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import emailjs from "@emailjs/browser";
 
 const Contact = () => {
   const form = useRef();
-  const [isSent, setIsSent] = useState(false);
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -22,7 +21,6 @@ const Contact = () => {
         "L2iTyUaqkTToIs0-j" // your public key
       )
       .then(() => {
-        setIsSent(true);
         form.current.reset();
         toast.success("Message sent successfully!", {
           position: "top-right",
